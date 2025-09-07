@@ -1,0 +1,1 @@
+<template><div>VideoChat (WebRTC)</div></template><script>export default {}</script>

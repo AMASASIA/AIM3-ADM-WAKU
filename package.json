@@ -1,0 +1,1 @@
+{ "name": "aim3-adm-waku", "version": "1.0.0", "dependencies": { "vue": "^3.0.0", "vue-router": "^4.0.0", "@waku/sdk": "^0.17.0" }, "scripts": { "dev": "vite" } }

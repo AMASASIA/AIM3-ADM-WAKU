@@ -1,0 +1,1 @@
+<template><div>ChatRoom (Waku)</div></template><script>export default {}</script>

@@ -1,0 +1,1 @@
+<template><div>AiMap (Future VC Cluster)</div></template><script>export default {}</script>
