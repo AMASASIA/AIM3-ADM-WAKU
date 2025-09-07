@@ -1,28 +1,5 @@
 # AIM3-ADM-WAKU
 
-
-
-AIM3-ADM-WAKU/
-├── public/
-│   └── index.html                ← SPAルート
-├── src/
-│   ├── App.vue                   ← ルートコンポーネント
-│   ├── main.js                   ← Vite起動ポイント
-│   ├── router/
-│   │   └── index.js              ← vue-router 設定
-│   ├── components/
-│   │   ├── ChatRoom.vue          ← P2Pチャット（Waku構成済）
-│   │   ├── ChatMessaging.vue     ← AI AdvocacyチャットUI
-│   │   ├── VideoChat.vue         ← WebRTCビデオチャットUI
-│   │   └── AiMap.vue             ← 将来的なVCクラスタ用マップUI
-│   └── views/
-│       └── Home.vue              ← 初期表示ビュー
-├── package.json                 ← Waku SDK含む依存関係
-├── vite.config.js              ← Vite構成
-├── .env.example                ← Waku bootnode 環境変数例
-└── README.md                   ← 英語の使用説明（起動手順付き）
-
-
 This is a Vite + Vue 3 + Waku-based starter dApp for AI + P2P interaction.
 
 # AIM3-ADM (v1.0) – All-in-One DAO & Messaging SuperApp
